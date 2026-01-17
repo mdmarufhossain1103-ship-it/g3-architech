@@ -1,0 +1,341 @@
+*{
+    padding: 0;
+    margin: 0;
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+header{
+    max-width: 100%;
+    width: 1920px;
+    background-color: rgba(255, 144, 14, 0.1);
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+}
+.navbar h2{
+    margin-top: 50px;
+    font-size: 2.8rem;
+    font-weight: bold;
+    color: #131313;
+}
+.list{
+    margin-top: 50px;
+}
+.list ul{
+    display: flex;
+    gap: 30px;
+}
+.list li{
+    list-style: none;
+}
+.list ul a{
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500px;
+    color: #424242;
+    line-height: 26px;
+}
+.brand{
+    margin-top: 116px;
+    text-align: center;
+}
+.brand h2{
+    font-size: 4rem;
+    font-weight: bold;
+}
+.brand p{
+    font-size: 1rem;
+    font-weight: 400px;
+    color: #727272;
+    line-height: 26px;
+    margin-bottom: 50px;
+}
+.btn{
+    margin: 0 auto;
+    background-color: #FF900E;
+    color: #FFFFFF;
+    padding: 20px 24px 20px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.25rem;
+    font-weight: 600px;
+    margin-top: 32px;
+    display: flex;
+    justify-content: center;
+}
+header img{
+    max-width: 93%;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    margin-top: 50px;
+    margin-bottom: 45px;
+}
+.container{
+    max-width: 85%;
+    width: 1318px;
+    margin: 0 auto;
+}
+.container-section{
+    display: flex;
+    gap: 73px;
+}
+.img-section{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-top: 85px;
+}
+.feature{
+    max-width: 34%;
+    margin-top: 287px;
+}
+.feature h2{
+    font-size: 2.8rem;
+    font-weight: 500px;
+    color: #727272;
+}
+.feature #our{
+    font-size: 2.8rem;
+    font-weight: bold;
+    color: #131313;
+}
+.feature #brown{
+    font-size: 2.8rem;
+    font-weight: bold;
+    color: #FF900E;
+    margin-bottom: 24px;
+}
+.feature p{
+    font-size: 1rem;
+    font-weight: 400px;
+    color: #727272;
+    margin-bottom: 32px;
+}
+.feature button,#year{
+    background-color: #FF900E;
+    color: #FFFFFF;
+    padding: 20px 24px 20px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.25rem;
+    font-weight: 600px;
+}
+.hero{
+    max-width: 94%;
+    height: 1159px;
+    margin: 0 auto;
+    margin-top: 130px;
+}
+.hero-section{
+    display: flex;
+    gap: 146px;
+}
+#year{
+    font-size: 4.06rem;
+    font-weight: bold;
+}
+#Experience{
+    font-size: 1.56rem;
+    font-weight: 500px;
+}
+#move{
+    margin-top: -77px;
+    margin-left: -92px;
+}
+#border{
+    border-left: 5px solid #FF900E;
+    padding: 20px;
+}
+.enjoy h2{
+    font-size: 2.8rem;
+    font-weight: bold;
+    color: #131313;
+    margin-bottom: 24px;
+}
+#variations{
+    font-size: 1rem;
+    font-weight: 400px;
+    color: #727272;
+    margin-bottom: 30px;
+}
+.card-container{
+    border-radius: 8px;
+}
+.card-section{
+    padding: 30px 42px 30px 30px;
+    box-shadow: 0px 4px 30px 0px rgba(0, 0, 0, 0.06);
+    margin-bottom: 20px;
+}
+.card-section h4{
+    font-size: 1.25rem;
+    font-weight: 600px;
+    color: #131313;
+    margin-bottom: 10px;
+}
+.card-section p{
+    font-size: 1rem;
+    font-weight: 400px;
+    color: #727272;
+}
+.fact{
+    margin-top: 130px;
+    margin-left: 240px;
+}
+.fact h2{
+    font-size: 2.8rem;
+    font-weight: bold;
+    color: #131313;
+    margin-bottom: 24px;
+}
+.fact p{
+    font-size: 1rem;
+    font-weight: 400px;
+    color: #727272;
+    margin-bottom: 100px;
+}
+.fact-card{
+    display: grid;
+    width: 246px;
+    grid-template-columns: repeat(4,1fr);
+    margin-left: 100px;
+    gap: 124px;
+}
+.fact-img{
+    border: 1px solid #FF900E;
+    border-radius: 8px;
+    padding: 45px 36px;
+    justify-content: center;
+    align-items: center;
+}
+.fact-img h2{
+    font-size: 2.8rem;
+    font-weight: 600px;
+    color: #424242;
+}
+.fact-img p{
+    font-size: 1.25rem;
+    font-weight: 600px;
+    color: #727272;
+}
+.sponsers{
+    text-align: center;
+    margin-top: 180px;
+}
+.sponsers h2{
+    font-size: 2.8rem;
+    font-weight: bold;
+    color: #131313;
+    margin-bottom: 22.88px;
+}
+.sponsers p{
+    font-size: 1rem;
+    font-weight: 400px;
+    color: #727272;
+    margin-bottom: 56px;
+}
+.logo{
+    width: 94%;
+    margin: 0 auto;
+}
+.logo-container{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 130px;
+    filter: grayscale(100%);
+    margin-bottom: 130px;
+}
+footer{
+    max-width: 93%;
+    margin: 0 auto;
+    background-color: #FFF4E7;
+    margin-bottom: 216px;
+}
+footer p{
+    text-align: center;
+    padding: 39px 410px 38px 410px;
+    font-size: 1rem;
+    font-weight: 400px;
+}
+
+/*Small device*/
+@media screen and (max-width:576px) {
+    nav,.list ul{
+        flex-direction: column;
+        text-align: center;
+        gap: none;
+    }
+    .brand{
+        flex-direction: column;
+        width: 93%;
+    }
+    .container-section{
+        flex-direction: column;
+        gap: 0px;
+        align-items: center;
+    }
+    .img-section{
+        grid-template-columns:repeat(1,1fr);
+    }
+    .hero-section{
+        flex-direction: column;
+    }
+    #archi{
+        max-width: 90%;
+    }
+  #move{
+    margin-top: 77px;
+    margin-left: 50px;
+}
+.fact{
+    margin-top: 1000px;
+    margin-left: 24px;
+}
+.fact-card{
+    grid-template-columns: repeat(1,1fr);
+}
+.logo-container{
+    grid-template-columns: repeat(2,1fr);
+    gap: 100px;
+}
+footer p{
+    padding: 10px 50px;
+}
+}
+/*Medium device*/
+@media screen and (min-width:576px) and (max-width:992px) {
+    header img{
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    margin-top: 50px;
+    margin-bottom: 45px;
+    }
+    .container-section{
+        flex-direction: column;
+        gap: 0px;
+        align-items: center;
+    }
+       .hero-section{
+        flex-direction: column;
+    }
+      #move{
+    margin-top: 77px;
+    margin-left: 50px;
+}
+.fact{
+    margin-top: 1300px;
+    margin-left: 24px;
+}
+.fact-card{
+    grid-template-columns: repeat(2,1fr);
+}
+.logo-container{
+    grid-template-columns: repeat(3,1fr);
+    gap: 100px;
+}
+footer p{
+    padding: 25px 100px;
+}
+}
